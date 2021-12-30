@@ -1,6 +1,6 @@
 # Welcome to the srustiShirolkar wiki!
 
-|sl.no,|name|hobbies|Address|roll no.|
+|sl.no|name|hobbies|Address|roll no.|
 
 |------|-------------|-------------|----------|--------|
 |01||srusti shirolkar|communication|hubli|251|
