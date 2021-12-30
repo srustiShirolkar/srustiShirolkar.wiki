@@ -5,5 +5,5 @@
 |-----|----|-------|-------|--------|
 |01|srusti |drawing|hubli|251|
 |02|nandini| painting|belguam|223|
-|03| pruthvi|travele|hospet|213|
-|04|tajreed|drawing |hubli|229|
+|03| pruthvi|travel|hospet|213|
+|04|tajreed|drawing|hubli|229|
